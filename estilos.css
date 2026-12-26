@@ -188,3 +188,9 @@ details.box .fs{display:grid;gap:10px;margin-top:14px}
 .note{font-size:14px;color:var(--mu);margin:8px 0 0}
 @media(max-width:1000px){.pw.has{grid-template-columns:1fr}.phone{display:none}}
 @media(max-width:600px){.add{grid-template-columns:1fr 1fr}.add .nm{grid-column:1/-1}.g2{grid-template-columns:1fr}.gr{grid-template-columns:1fr}.ra{justify-content:flex-start}}
+
+.edf{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:10px;align-items:end;padding:12px;border:1px solid var(--ln);border-radius:12px}
+.edf[hidden]{display:none}
+.edf .eb{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}
+.edf .h{grid-column:1/-1;margin:0}
+@media (max-width:560px){.edf{grid-template-columns:1fr}}
