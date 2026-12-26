@@ -1,5 +1,373 @@
 {
- "savedAt": 0,
- "theme": {"pal": "noche", "font": "Parisienne"},
- "guests": []
+ "savedAt": 1798141333486,
+ "ev": {
+  "date": "2027-01-30",
+  "time": "16:30",
+  "wa": "3144466001",
+  "cover": "fotos/portada.jpg",
+  "name": "Jessica Nicol Saavedra Santamaría"
+ },
+ "theme": {
+  "pal": "noche",
+  "font": "Parisienne"
+ },
+ "sec": {
+  "padres": {
+   "names": "Ludwing Saavedra & Albina Santamaría"
+  },
+  "eventos": {
+   "title": "Dónde y cuándo",
+   "items": [
+    {
+     "name": "Eucaristía y celebración",
+     "date": "2027-01-30",
+     "time": "16:30",
+     "place": "Finca El Plan",
+     "addr": "",
+     "map": ""
+    }
+   ]
+  },
+  "itinerario": {
+   "on": false
+  },
+  "galeria": {
+   "photos": [
+    "fotos/g-01.jpg",
+    "fotos/g-02.jpg",
+    "fotos/g-03.jpg",
+    "fotos/g-04.jpg",
+    "fotos/g-05.jpg",
+    "fotos/g-06.jpg",
+    "fotos/g-07.jpg",
+    "fotos/g-08.jpg",
+    "fotos/g-09.jpg"
+   ]
+  },
+  "confirmar": {
+   "deadline": "2027-01-20"
+  }
+ },
+ "guests": [
+  {
+   "id": "i019gat",
+   "name": "René Mendoza, sra. e hijos",
+   "n": 5
+  },
+  {
+   "id": "i022bf8",
+   "name": "Josué Martínez, sra. e hijo",
+   "n": 3
+  },
+  {
+   "id": "i03hab7",
+   "name": "Pedro Santamaría, sra. e hija",
+   "n": 3
+  },
+  {
+   "id": "i044ye6",
+   "name": "Álvaro Santamaría",
+   "n": 1
+  },
+  {
+   "id": "i05znhd",
+   "name": "Nancy e hijos",
+   "n": 3
+  },
+  {
+   "id": "i06mrzn",
+   "name": "Horacio Pinzón e hijo",
+   "n": 2
+  },
+  {
+   "id": "i07jpjn",
+   "name": "Clemente Santamaría",
+   "n": 1
+  },
+  {
+   "id": "i08h86g",
+   "name": "Hernando Saavedra, sra. e hijos",
+   "n": 4
+  },
+  {
+   "id": "i096n4m",
+   "name": "Néstor Saavedra e hijo",
+   "n": 2
+  },
+  {
+   "id": "i10hk82",
+   "name": "Nelson Saavedra",
+   "n": 1
+  },
+  {
+   "id": "i11tqhv",
+   "name": "Fabián Saavedra",
+   "n": 1
+  },
+  {
+   "id": "i12r5qs",
+   "name": "Diego Saavedra y sra.",
+   "n": 2
+  },
+  {
+   "id": "i13crv4",
+   "name": "Luis García, sra. e hijos",
+   "n": 4
+  },
+  {
+   "id": "i14nrvm",
+   "name": "Gerson Morales, sra. e hijos",
+   "n": 5
+  },
+  {
+   "id": "i158zxr",
+   "name": "Gabriel Ojeda, sra. e hijos",
+   "n": 7
+  },
+  {
+   "id": "i16p364",
+   "name": "Edinson Jaimes, sra. e hijas",
+   "n": 4
+  },
+  {
+   "id": "i17cs99",
+   "name": "Alexis Jaimes, sra. e hijos",
+   "n": 5
+  },
+  {
+   "id": "i185age",
+   "name": "Carlos Villamizar, sra. e hijos",
+   "n": 4
+  },
+  {
+   "id": "i19ufw9",
+   "name": "Wilson Rey, sra. e hija",
+   "n": 3
+  },
+  {
+   "id": "i204z62",
+   "name": "Juan Carlos Galeano, sra. e hija",
+   "n": 3
+  },
+  {
+   "id": "i21akts",
+   "name": "Yulieth Pallarés e hija",
+   "n": 2
+  },
+  {
+   "id": "i22e76d",
+   "name": "Yonier Pinzón y sra.",
+   "n": 2
+  },
+  {
+   "id": "i237dpb",
+   "name": "Leider Pinzón y sra.",
+   "n": 2
+  },
+  {
+   "id": "i24cr25",
+   "name": "Nelly e hijos",
+   "n": 3
+  },
+  {
+   "id": "i258ukp",
+   "name": "Ana e hija",
+   "n": 2
+  },
+  {
+   "id": "i268thf",
+   "name": "Mauricio Díaz, sra. e hijos",
+   "n": 4
+  },
+  {
+   "id": "i27u9tn",
+   "name": "Yenny Martínez e hijas",
+   "n": 3
+  },
+  {
+   "id": "i28chkk",
+   "name": "Leydi Martínez e hijos",
+   "n": 3
+  },
+  {
+   "id": "i29f5xm",
+   "name": "Nubia Sandoval e hijo",
+   "n": 2
+  },
+  {
+   "id": "i30p7sm",
+   "name": "Víctor Sandoval y sra.",
+   "n": 2
+  },
+  {
+   "id": "i316r4c",
+   "name": "Germán Martínez, sra. e hijo",
+   "n": 3
+  },
+  {
+   "id": "i323854",
+   "name": "Cristian Corea",
+   "n": 1
+  },
+  {
+   "id": "i33jsed",
+   "name": "Jorge Corea, sra., hija y nieta",
+   "n": 4
+  },
+  {
+   "id": "i34yspp",
+   "name": "Alexander Aranda, sra. e hijo",
+   "n": 3
+  },
+  {
+   "id": "i35a5j8",
+   "name": "Leonor Martínez e hijo",
+   "n": 2
+  },
+  {
+   "id": "i3692ck",
+   "name": "Hilda Martínez",
+   "n": 1
+  },
+  {
+   "id": "i37cbr7",
+   "name": "Pedro Pablo Santamaría",
+   "n": 1
+  },
+  {
+   "id": "i38b9jf",
+   "name": "Rogelio Saavedra, sra. e hija",
+   "n": 3
+  },
+  {
+   "id": "i395svs",
+   "name": "Hermes Maldonado, sra. e hijo",
+   "n": 3
+  },
+  {
+   "id": "i406sbt",
+   "name": "Esperanza Hernández",
+   "n": 1
+  },
+  {
+   "id": "i41bs5c",
+   "name": "Ramiro Hernández",
+   "n": 1
+  },
+  {
+   "id": "i42v9rh",
+   "name": "Timo Hernández, sra. e hijo",
+   "n": 3
+  },
+  {
+   "id": "i4333vr",
+   "name": "Eugenio Neira, sra. e hijos",
+   "n": 4
+  },
+  {
+   "id": "i44z2jy",
+   "name": "Nosotros",
+   "n": 4
+  },
+  {
+   "id": "i45cwab",
+   "name": "Jesús Estévez, sra. e hijas",
+   "n": 4
+  },
+  {
+   "id": "i46m3x5",
+   "name": "Arley Madrid, sra. e hijas",
+   "n": 4
+  },
+  {
+   "id": "i47pqnb",
+   "name": "Campos Hernández, sra. e hijo",
+   "n": 3
+  },
+  {
+   "id": "i48w8zk",
+   "name": "Dania Saavedra",
+   "n": 1
+  },
+  {
+   "id": "i49wrku",
+   "name": "David Cuevas, sra. e hijo",
+   "n": 2
+  },
+  {
+   "id": "i505a4q",
+   "name": "Sacerdote",
+   "n": 2
+  },
+  {
+   "id": "i51767p",
+   "name": "Jairo Bohórquez, sra. e hijos",
+   "n": 6
+  },
+  {
+   "id": "i52a7y8",
+   "name": "Ferney Bohórquez y sra.",
+   "n": 2
+  },
+  {
+   "id": "i53nwp8",
+   "name": "Deison Pallarés",
+   "n": 1
+  },
+  {
+   "id": "i54taej",
+   "name": "Jairo Argüello y sra.",
+   "n": 2
+  },
+  {
+   "id": "i55hstm",
+   "name": "Marcos Almeida, sra. e hijos",
+   "n": 4
+  },
+  {
+   "id": "i56m8hy",
+   "name": "Paola Hernández e hijo",
+   "n": 2
+  },
+  {
+   "id": "i57vmsm",
+   "name": "Eugenia Hernández",
+   "n": 1
+  },
+  {
+   "id": "i58awnz",
+   "name": "Jorge, sra. e hijo",
+   "n": 3
+  },
+  {
+   "id": "i59hm8b",
+   "name": "Arturo Hernández y sra.",
+   "n": 2
+  },
+  {
+   "id": "i606fx6",
+   "name": "Manuel Sandoval, sra. e hijo",
+   "n": 3
+  },
+  {
+   "id": "i61t29d",
+   "name": "Johan",
+   "n": 1
+  },
+  {
+   "id": "i6252vp",
+   "name": "Miguel",
+   "n": 1
+  },
+  {
+   "id": "i63m676",
+   "name": "Humberto Porras, sra. e hijas",
+   "n": 4
+  },
+  {
+   "id": "i64emdm",
+   "name": "María Teresa Villamizar",
+   "n": 1
+  }
+ ]
 }
