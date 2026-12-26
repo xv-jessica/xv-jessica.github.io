@@ -1,5 +1,5 @@
 {
- "savedAt": 1798328282458,
+ "savedAt": 1798328605588,
  "ev": {
   "name": "Jessica Nicol",
   "phrase": "El día más soñado por fin llegó",
@@ -63,14 +63,10 @@
    "text": "",
    "photos": [
     "fotos/g-01.jpg",
-    "fotos/g-02.jpg",
     "fotos/g-03.jpg",
-    "fotos/g-04.jpg",
     "fotos/g-05.jpg",
     "fotos/g-06.jpg",
-    "fotos/g-07.jpg",
-    "fotos/g-08.jpg",
-    "fotos/g-09.jpg"
+    "fotos/g-07.jpg"
    ]
   },
   "cierre": {
