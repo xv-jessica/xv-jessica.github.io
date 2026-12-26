@@ -8,7 +8,7 @@ const REL=/^(fotos|musica)\/[\w.-]+$/;
 const img=u=>{u=String(u||'');if(LOCAL[u])return LOCAL[u];if(REL.test(u))return u+'?v='+(S.savedAt||0);return(u.startsWith('data:image/')||https(u))?u:''};
 const media=u=>{u=String(u||'');if(LOCAL[u])return LOCAL[u];if(REL.test(u))return u+'?v='+(S.savedAt||0);return https(u)};
 
-const PALS={esmeralda:['Esmeralda y oro','#1d3d30','#fbf8f1','#1d2b24','#9c7a35','#e2c47e'],noche:['Noche y plata','#16181d','#f6f6f4','#1b1d22','#6f7682','#ccd2dc'],zafiro:['Zafiro y plata','#152a4a','#f7f8fb','#18213a','#3d5f94','#c9d3e3'],champan:['Champán y negro','#221d1a','#faf6ef','#261f1b','#a38450','#e4cc9a'],marfil:['Marfil y oro','#5a4a33','#fffdf8','#2e2619','#a8853d','#f1dfb4']};
+const PALS={esmeralda:['Esmeralda y oro','#1d3d30','#fbf8f1','#1d2b24','#9c7a35','#e2c47e'],noche:['Noche y plata','#16181d','#f6f6f4','#1b1d22','#6f7682','#ccd2dc'],zafiro:['Zafiro y plata','#152a4a','#f7f8fb','#18213a','#3d5f94','#c9d3e3'],champan:['Champán y negro','#221d1a','#faf6ef','#261f1b','#a38450','#e4cc9a'],marfil:['Marfil y oro','#5a4a33','#fffdf8','#2e2619','#a8853d','#f1dfb4'],lavanda:['Lavanda y rosa','#6e4262','#fbf4f4','#3b2535','#8c6c9e','#cdbefa']};
 const FONTS=['Pinyon Script','Great Vibes','Parisienne'];
 const D={savedAt:0,ev:{name:'Nombre de la quinceañera',phrase:'El día más soñado por fin llegó',date:'2027-01-30',time:'19:00',wa:'3102905064',cover:''},
  theme:{pal:'esmeralda',font:'Pinyon Script'},music:{src:'',title:''},
