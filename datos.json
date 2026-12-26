@@ -1,21 +1,50 @@
 {
- "savedAt": 1798141333486,
+ "savedAt": 1798328282458,
  "ev": {
+  "name": "Jessica Nicol",
+  "phrase": "El día más soñado por fin llegó",
   "date": "2027-01-30",
-  "time": "16:30",
+  "time": "17:00",
   "wa": "3144466001",
-  "cover": "fotos/portada.jpg",
-  "name": "Jessica Nicol Saavedra Santamaría"
+  "cover": "fotos/portada.jpg"
  },
  "theme": {
   "pal": "lavanda",
   "font": "Parisienne"
  },
+ "music": {
+  "src": "",
+  "title": ""
+ },
  "sec": {
+  "reserva": {
+   "on": true,
+   "title": "Reservado para"
+  },
+  "musica": {
+   "on": true,
+   "title": "Dale play",
+   "text": "La canción de mi noche",
+   "link": ""
+  },
+  "cuenta": {
+   "on": true,
+   "title": "Faltan"
+  },
+  "bienvenida": {
+   "on": true,
+   "title": "Bienvenidos",
+   "text": "Hay noches que se esperan toda la vida. Esta es la mía, y no estaría completa sin ti. Acompáñame a celebrar el comienzo de una nueva etapa."
+  },
   "padres": {
-   "names": "Ludwing Saavedra & Albina Santamaría"
+   "on": true,
+   "title": "Con la bendición de mis padres",
+   "names": "Ludwing Saavedra & Albina Santamaría",
+   "text": "Tienen el honor de invitarte",
+   "photo": ""
   },
   "eventos": {
+   "on": true,
    "title": "Dónde y cuándo",
    "items": [
     {
@@ -28,10 +57,10 @@
     }
    ]
   },
-  "itinerario": {
-   "on": false
-  },
   "galeria": {
+   "on": true,
+   "title": "Momentos",
+   "text": "",
    "photos": [
     "fotos/g-01.jpg",
     "fotos/g-02.jpg",
@@ -44,8 +73,84 @@
     "fotos/g-09.jpg"
    ]
   },
+  "cierre": {
+   "on": true,
+   "text": "Tu presencia hará de esta noche un recuerdo que guardaré para siempre."
+  },
+  "vestimenta": {
+   "on": false,
+   "title": "Código de vestimenta",
+   "text": "Formal o elegante."
+  },
+  "itinerario": {
+   "on": false,
+   "title": "Itinerario",
+   "text": "Así será la noche:",
+   "items": [
+    {
+     "time": "19:00",
+     "what": "Llegada de invitados"
+    },
+    {
+     "time": "19:45",
+     "what": "Entrada de la quinceañera"
+    },
+    {
+     "time": "20:15",
+     "what": "Vals"
+    },
+    {
+     "time": "21:00",
+     "what": "Cena"
+    },
+    {
+     "time": "22:00",
+     "what": "Brindis y torta"
+    },
+    {
+     "time": "22:30",
+     "what": "¡A bailar!"
+    }
+   ]
+  },
+  "cancion": {
+   "on": true,
+   "title": "¿Qué canción no puede faltar?",
+   "text": "Ayúdame a armar la lista de la fiesta.",
+   "link": ""
+  },
+  "tips": {
+   "on": true,
+   "title": "Tips y notas",
+   "text": "Llega con tiempo para disfrutar la entrada.\nLa noche en el campo es fresca: lleva un abrigo.\nComparte tus fotos en el álbum de la fiesta."
+  },
+  "regalos": {
+   "on": true,
+   "title": "Lluvia de sobres",
+   "text": "Tu presencia es mi mejor regalo. Si deseas tener un detalle conmigo, habrá un buzón para sobres en la recepción."
+  },
+  "deseos": {
+   "on": true,
+   "title": "Buenos deseos",
+   "text": "Déjame un mensaje que pueda leer siempre.",
+   "link": ""
+  },
+  "album": {
+   "on": true,
+   "title": "Álbum de la fiesta",
+   "text": "Sube aquí las fotos que tomes esa noche.",
+   "link": ""
+  },
   "confirmar": {
-   "deadline": "2027-01-20"
+   "on": true,
+   "title": "Confirma tu asistencia",
+   "text": "Por favor confírmanos antes de la fecha límite.",
+   "deadline": "2027-01-20",
+   "link": ""
+  },
+  "final": {
+   "on": true,
+   "text": "¡Te esperamos!"
   }
  },
  "guests": [
