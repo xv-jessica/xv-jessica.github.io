@@ -266,3 +266,4 @@ details.box .fs{display:grid;gap:10px;margin-top:14px}
 .gr{grid-template-columns:minmax(0,1fr);align-items:start}
 .gr .ra{justify-content:flex-start}
 .gr .sent input{flex:none}
+.gr .sent .warn{color:var(--dg)}
