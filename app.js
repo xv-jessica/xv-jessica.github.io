@@ -95,6 +95,8 @@ document.addEventListener('submit',async e=>{const f=e.target.closest&&e.target.
  b.disabled=true;ok.textContent='Enviando…';
  try{await fetch(u,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)});ok.textContent=d.tipo==='cancion'?'¡Gracias! Tu canción ya está en la lista.':'¡Gracias! Tu mensaje llegó.';f.elements.texto.value=''}
  catch(err){ok.textContent='No se pudo enviar. Revisa tu conexión e inténtalo de nuevo.'}b.disabled=false});
+/* Galería: cada foto se muestra con su forma real. La principal y las horizontales ocupan todo el ancho sin recorte; las verticales van de a dos. */
+function galFit(im){const b=im.parentNode,w=im.naturalWidth,h=im.naturalHeight;if(!w||!h)return;const land=w>h;b.classList.toggle('land',land);if(land||b===b.parentNode.firstElementChild)im.style.aspectRatio=w+'/'+h}
 function invHTML(g){
  const e=S.ev,s=S.sec,n=g?g.n:0,cov=img(e.cover),msrc=media(S.music.src),ph=(s.galeria.photos||[]).map(img).filter(Boolean);
  const conf=g?`Hola, soy ${g.name}. Confirmo mi asistencia a los XV años de ${e.name} (${n} ${n===1?'persona':'personas'}).`:`Hola, confirmo mi asistencia a los XV años de ${e.name}.`;
@@ -106,7 +108,7 @@ function invHTML(g){
  h+=sec('bienvenida',`<p class="lede">${tx(s.bienvenida.text)}</p>`);
  h+=sec('padres',`${img(s.padres.photo)?`<img class="ppic" src="${esc(img(s.padres.photo))}" alt="Padres de ${esc(e.name)}">`:''}<p class="pnames">${tx(s.padres.names)}</p><p>${tx(s.padres.text)}</p>`);
  h+=sec('eventos',`<div class="evs">${(s.eventos.items||[]).map(v=>`<div class="ev"><h3>${esc(v.name)}</h3><p class="when">${esc(fdate(v.date))}</p><p>${esc(ftime(v.time))}</p><p><strong>${esc(v.place)}</strong>${v.addr?'<br>'+esc(v.addr):''}</p><div class="row2"><a class="bt" href="${esc(mapU(v))}" target="_blank" rel="noopener">Cómo llegar</a>${cal(v)?`<a class="bt o" href="${esc(cal(v))}" target="_blank" rel="noopener">Agendar</a>`:''}</div></div>`).join('')}</div>`);
- if(ph.length)h+=sec('galeria',`${s.galeria.text?`<p>${tx(s.galeria.text)}</p>`:''}<div class="gal">${ph.map((u,i)=>`<button data-lb="${i}" aria-label="Ver foto ${i+1}"><img src="${esc(u)}" alt=""></button>`).join('')}</div>`);
+ if(ph.length)h+=sec('galeria',`${s.galeria.text?`<p>${tx(s.galeria.text)}</p>`:''}<div class="gal">${ph.map((u,i)=>`<button data-lb="${i}" aria-label="Ver foto ${i+1}"><img src="${esc(u)}" alt="" onload="galFit(this)"></button>`).join('')}</div>`);
  h+=sec('cierre',`<p class="quote">${tx(s.cierre.text)}</p>`,false);
  h+=sec('vestimenta',`<p class="lede">${tx(s.vestimenta.text)}</p>`);
  h+=sec('itinerario',`<p>${tx(s.itinerario.text)}</p><ul class="itn">${(s.itinerario.items||[]).map(v=>`<li><b>${esc(ftime(v.time))}</b><span>${esc(v.what)}</span></li>`).join('')}</ul>`);

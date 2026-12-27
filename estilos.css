@@ -267,3 +267,7 @@ details.box .fs{display:grid;gap:10px;margin-top:14px}
 .gr .ra{justify-content:flex-start}
 .gr .sent input{flex:none}
 .gr .sent .warn{color:var(--dg)}
+/* Galería adaptada a la orientación de cada foto */
+.gal{grid-auto-flow:dense}
+.gal button.land{grid-column:1/-1}
+.gal button:first-child:not(.land){justify-self:center;width:min(100%,460px)}
