@@ -1,5 +1,5 @@
 {
- "savedAt": 1798339609499,
+ "savedAt": 1798339650646,
  "ev": {
   "name": "Jessica Nicol",
   "phrase": "El día más soñado por fin llegó",
@@ -161,6 +161,11 @@
   }
  },
  "guests": [
+  {
+   "id": "igy4nh4",
+   "name": "Katherine Ojeda",
+   "n": 1
+  },
   {
    "id": "in30iil",
    "name": "Daniela Ojeda e hijos",
