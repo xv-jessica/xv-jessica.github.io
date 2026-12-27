@@ -129,10 +129,10 @@ document.addEventListener('click',e=>{const p=e.target.closest('[data-play]');if
  const l=e.target.closest('[data-lb]');if(l){lightbox(+l.dataset.lb)}});
 
 function guestView(g){
- $('#app').innerHTML=(fromPanel?'<button class="b back" id="bk">Volver al panel</button>':'')+`<div class="cq">${invHTML(g)}</div>`+(g&&!fromPanel?`<div class="env" style="${vars()}" role="button" tabindex="0" aria-label="Abrir invitación"><div class="h et"></div><div class="h eb"></div><div class="c"><div class="s">XV</div><p>Querido(a)</p><h1>${esc(g.name)}</h1><span class="bt" style="background:var(--acc2);border-color:var(--acc2);color:var(--deep)">Abrir invitación</span></div></div>`:'');
+ $('#app').innerHTML=(fromPanel?'<button class="b back" id="bk">Volver al panel</button>':'')+`<div class="cq">${invHTML(g)}</div>`+(!fromPanel?`<div class="env" style="${vars()}" role="button" tabindex="0" aria-label="Abrir invitación"><div class="ew"><p class="eq">${g?'Querido(a)':'Estás invitado(a) a los XV años de'}</p><h1>${esc(g?g.name:S.ev.name)}</h1><div class="eo"><div class="ebk"></div><div class="ecard"><span>XV</span><b>${esc(S.ev.name)}</b></div><div class="efr"></div><div class="efl"></div><div class="es">Abrir</div></div><p class="eh">Toca el sello para abrir</p></div></div>`:'');
  tick();document.title='Mis XV años · '+S.ev.name;animate(document,false);if(!(g&&!fromPanel))go(document);
  const bk=$('#bk');if(bk)bk.onclick=()=>{fromPanel=false;if(au)au.pause();panel();scrollTo(0,0)};
- const env=$('.env');if(env){document.body.style.overflow='hidden';const open=()=>{if(env.classList.contains('open'))return;env.classList.add('open');setTimeout(()=>go(document),450);document.body.style.overflow='';const a=audio();if(a)a.play().catch(()=>{});setTimeout(()=>env.remove(),1400)};env.onclick=open;env.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}};env.focus()}
+ const env=$('.env');if(env){document.body.style.overflow='hidden';const cq=$('.cq');if(cq)cq.classList.add('pre');const rm=matchMedia('(prefers-reduced-motion: reduce)').matches,T=rm?[0,0,300]:[2000,2100,3000];const open=()=>{if(env.classList.contains('open'))return;env.classList.add('open');const a=audio();if(a)a.play().catch(()=>{});setTimeout(()=>{scrollTo(0,0);if(cq)cq.classList.remove('pre');document.body.style.overflow=''},T[0]);setTimeout(()=>go(document),T[1]);setTimeout(()=>env.remove(),T[2])};env.onclick=open;env.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}};env.focus()}
 }
 
 /* ---------- panel ---------- */
