@@ -1,5 +1,5 @@
 {
- "savedAt": 1798330388196,
+ "savedAt": 1798333629905,
  "ev": {
   "name": "Jessica Nicol",
   "phrase": "El día más soñado por fin llegó",
@@ -15,6 +15,9 @@
  "music": {
   "src": "musica/cancion.mp3",
   "title": ""
+ },
+ "inbox": {
+  "url": "https://script.google.com/macros/s/AKfycbyJgFxc5JTgrQ1QCccFNSyeo7924XO-2cgWsyPs-_Dy4J0-mysPRvN37PYt6TCdhcWS/exec"
  },
  "sec": {
   "reserva": {
