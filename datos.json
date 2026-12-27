@@ -1,5 +1,5 @@
 {
- "savedAt": 1798330009393,
+ "savedAt": 1798330144969,
  "ev": {
   "name": "Jessica Nicol",
   "phrase": "El día más soñado por fin llegó",
@@ -51,6 +51,14 @@
      "name": "Eucaristía y celebración",
      "date": "2027-01-30",
      "time": "17:00",
+     "place": "Finca El Plan",
+     "addr": "",
+     "map": "https://maps.app.goo.gl/Jx63MC3Vz9FJkrJ9A"
+    },
+    {
+     "name": "Recepcion",
+     "date": "2027-01-30",
+     "time": "18:00",
      "place": "Finca El Plan",
      "addr": "",
      "map": "https://maps.app.goo.gl/Jx63MC3Vz9FJkrJ9A"
