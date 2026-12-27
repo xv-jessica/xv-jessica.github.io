@@ -221,3 +221,24 @@ details.box .fs{display:grid;gap:10px;margin-top:14px}
 .cq{transition:transform 1.5s cubic-bezier(.2,.75,.25,1),opacity 1.2s ease}
 .cq.pre{transform:translateY(90px);opacity:0}
 @media(prefers-reduced-motion:reduce){.env,.ecard,.efl,.es,.cq{transition:none!important;animation:none!important}}
+
+/* Buzón: formularios de buenos deseos y canciones */
+.msg{display:grid;gap:10px;max-width:340px;margin:16px auto 0;text-align:left}
+.sec .msg input:not([type=checkbox]),.sec .msg textarea{width:100%;font:400 17px/1.4 "Cormorant Garamond",serif;padding:12px 14px;border-radius:12px;border:1px solid color-mix(in srgb,var(--acc) 45%,transparent);background:#ffffffb3;color:var(--ink)}
+.msg textarea{min-height:110px;resize:vertical}
+.sec.dk .msg input:not([type=checkbox]),.sec.dk .msg textarea{border-color:color-mix(in srgb,var(--acc2) 55%,transparent);background:#ffffff14;color:#fff}
+.dk .msg ::placeholder{color:#ffffffa6}
+.msg .bt{justify-self:center;margin-top:4px;cursor:pointer}
+.msg .bt:disabled{opacity:.6}
+.msg .ok{margin:0;text-align:center;font-size:16px;min-height:1.2em;max-width:none}
+/* Panel: pestaña Mensajes */
+.steps{margin:10px 0;padding-left:20px;line-height:1.5}
+.steps li+li{margin-top:6px}
+#mcode{font:12px/1.4 ui-monospace,Consolas,monospace;min-height:120px}
+.mh{margin:18px 0 6px;font-size:16px}
+.mi{padding:10px 0;border-top:1px solid var(--ln)}
+.mi p{margin:0 0 4px;white-space:pre-wrap;overflow-wrap:anywhere}
+.mi span{font-size:13px;color:var(--mu)}
+.gr .pv{display:block;margin-top:2px;font-size:13px;color:var(--mu)}
+.edf .fw{grid-column:1/-1}
+.edf textarea{min-height:64px}
