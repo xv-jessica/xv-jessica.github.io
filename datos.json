@@ -1,5 +1,5 @@
 {
- "savedAt": 1798330265449,
+ "savedAt": 1798330278507,
  "ev": {
   "name": "Jessica Nicol",
   "phrase": "El día más soñado por fin llegó",
@@ -157,6 +157,11 @@
   }
  },
  "guests": [
+  {
+   "id": "ilx5t3q",
+   "name": "Lina Fuentes",
+   "n": 1
+  },
   {
    "id": "i2xe8n8",
    "name": "Deyvid y Novia",
