@@ -242,3 +242,23 @@ details.box .fs{display:grid;gap:10px;margin-top:14px}
 .gr .pv{display:block;margin-top:2px;font-size:13px;color:var(--mu)}
 .edf .fw{grid-column:1/-1}
 .edf textarea{min-height:64px}
+/* Panel: pestaña Organización */
+.osum{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:12px}
+.osum div{border:1px solid var(--ln);border-radius:12px;padding:10px 12px;background:var(--ui)}
+.osum b{display:block;font-size:20px}
+.osum span{font-size:13px;color:var(--mu)}
+.ofil{display:grid;grid-template-columns:160px minmax(0,1fr);gap:8px;margin:12px 0 4px}
+.og{display:grid;grid-template-columns:minmax(0,1.3fr) 110px minmax(0,1.2fr) minmax(0,1.2fr);gap:8px;align-items:end;padding:10px 0;border-top:1px solid var(--ln)}
+.og .on b{display:block;overflow-wrap:anywhere}
+.og .on span{font-size:13px;color:var(--mu)}
+.og label,.ob label{font-size:13px}
+.ob{display:grid;grid-template-columns:minmax(0,1.4fr) 130px 130px minmax(0,1.4fr) auto;gap:8px;align-items:end;padding:10px 0;border-top:1px solid var(--ln)}
+.ot{display:grid;grid-template-columns:28px minmax(0,1fr) 150px auto;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--ln)}
+.ot input[type=checkbox]{width:22px;height:22px;accent-color:#2f7a55}
+.ot.done input:not([type=checkbox]){text-decoration:line-through;color:var(--mu)}
+@media (max-width:700px){.og{grid-template-columns:1fr 1fr}.og .on{grid-column:1/-1}.og label:last-child{grid-column:1/-1}.ob{grid-template-columns:1fr 1fr}.ob .c1{grid-column:1/-1}.ob .del{justify-self:start}.ot{grid-template-columns:28px minmax(0,1fr) auto}.ot input[type=date]{grid-column:2/3}.ofil{grid-template-columns:1fr}}
+.gr .sent{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:6px;font-size:14px}
+.gr .sent label{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.gr .sent input{width:18px;height:18px;accent-color:#2f7a55}
+.gr .sent span{display:inline;font-size:13px}
+@media (min-width:701px){.og{grid-template-columns:minmax(0,1.3fr) 130px 100px minmax(0,1.1fr) minmax(0,1.1fr)}}
