@@ -128,11 +128,18 @@ function lightbox(i,root){const ph=(S.sec.galeria.photos||[]).map(img).filter(Bo
 document.addEventListener('click',e=>{const p=e.target.closest('[data-play]');if(p){const a=audio();if(a){a.paused?a.play().catch(()=>{}):a.pause()}return}
  const l=e.target.closest('[data-lb]');if(l){lightbox(+l.dataset.lb)}});
 
+/* Desplazamiento vertical automático: la tarjeta va pasando sola. Se pausa si el invitado toca o desliza y sigue a los 6 s; se detiene al final. */
+function autoScroll(){const SP=45,WAIT=6000,ev=['wheel','touchstart','pointerdown','keydown'];let y=scrollY,last=0,hold=0;
+ const pause=()=>{hold=performance.now()+WAIT},end=()=>ev.forEach(e=>removeEventListener(e,pause));ev.forEach(e=>addEventListener(e,pause,{passive:true}));
+ const step=t=>{if(!$('.cq'))return end();const dt=last?Math.min(.1,(t-last)/1000):0;last=t;
+  if(Math.abs(scrollY-Math.round(y))>3&&dt)pause();if(t<hold||$('.lb'))y=scrollY;else{y+=SP*dt;scrollTo(0,y)}
+  if(y+innerHeight>=document.documentElement.scrollHeight-2)return end();requestAnimationFrame(step)};
+ requestAnimationFrame(step)}
 function guestView(g){
  $('#app').innerHTML=(fromPanel?'<button class="b back" id="bk">Volver al panel</button>':'')+`<div class="cq">${invHTML(g)}</div>`+(!fromPanel?`<div class="env" style="${vars()}" role="button" tabindex="0" aria-label="Abrir invitación"><div class="ew"><p class="eq">${g?'Querido(a)':'Estás invitado(a) a los XV años de'}</p><h1>${esc(g?g.name:S.ev.name)}</h1><div class="eo"><div class="ebk"></div><div class="ecard"><span>XV</span><b>${esc(S.ev.name)}</b></div><div class="efr"></div><div class="efl"></div><div class="es">Abrir</div></div><p class="eh">Toca el sello para abrir</p></div></div>`:'');
  tick();document.title='Mis XV años · '+S.ev.name;animate(document,false);if(!(g&&!fromPanel))go(document);
  const bk=$('#bk');if(bk)bk.onclick=()=>{fromPanel=false;if(au)au.pause();panel();scrollTo(0,0)};
- const env=$('.env');if(env){document.body.style.overflow='hidden';const cq=$('.cq');if(cq)cq.classList.add('pre');const rm=matchMedia('(prefers-reduced-motion: reduce)').matches,T=rm?[0,0,300]:[2000,2100,3000];const open=()=>{if(env.classList.contains('open'))return;env.classList.add('open');const a=audio();if(a)a.play().catch(()=>{});setTimeout(()=>{scrollTo(0,0);if(cq)cq.classList.remove('pre');document.body.style.overflow=''},T[0]);setTimeout(()=>go(document),T[1]);setTimeout(()=>env.remove(),T[2])};env.onclick=open;env.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}};env.focus()}
+ const env=$('.env');if(env){document.body.style.overflow='hidden';const cq=$('.cq');if(cq)cq.classList.add('pre');const rm=matchMedia('(prefers-reduced-motion: reduce)').matches,T=rm?[0,0,300]:[2000,2100,3000];const open=()=>{if(env.classList.contains('open'))return;env.classList.add('open');const a=audio();if(a)a.play().catch(()=>{});setTimeout(()=>{scrollTo(0,0);if(cq)cq.classList.remove('pre');document.body.style.overflow=''},T[0]);setTimeout(()=>go(document),T[1]);setTimeout(()=>{env.remove();if(!rm)setTimeout(autoScroll,700)},T[2])};env.onclick=open;env.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}};env.focus()}
 }
 
 /* ---------- panel ---------- */
